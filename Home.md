@@ -11,21 +11,21 @@ Initial page:
 
 Results upon user search:
 
-https://github.com/NikhilaChinthakindhi/BrowseVideos_App/blob/master/images/2.PNG
+![](https://github.com/NikhilaChinthakindhi/BrowseVideos_App/blob/master/images/2.PNG)
 
 
-https://github.com/NikhilaChinthakindhi/BrowseVideos_App/blob/master/images/3.PNG
+![](https://github.com/NikhilaChinthakindhi/BrowseVideos_App/blob/master/images/3.PNG)
  
  
 
 HTML code:
  
-https://github.com/NikhilaChinthakindhi/BrowseVideos_App/blob/master/images/4.PNG
+![](https://github.com/NikhilaChinthakindhi/BrowseVideos_App/blob/master/images/4.PNG)
 
 
 JavaScript code:
 
-https://github.com/NikhilaChinthakindhi/BrowseVideos_App/blob/master/images/5.PNG
+![](https://github.com/NikhilaChinthakindhi/BrowseVideos_App/blob/master/images/5.PNG)
 
 
  
